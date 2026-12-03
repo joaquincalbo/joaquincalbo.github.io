@@ -1,14 +1,14 @@
-# main links
+# Generado automáticamente desde datos_web.xlsx: no lo edites aquí, cambia el Excel.
 main:
-   - title: "Research"
-     url: /research/
-   - title: "People"
-     url: /people/
-   - title: "Funding"
-     url: /funding/
-   - title: "Teaching"
-     url: /teaching/
-   - title: "CMD"
-     url: /cmd/
-   - title: "Contact"
-     url: /contact/
+- title: Research
+  url: /research/
+- title: People
+  url: /people/
+- title: Funding
+  url: /funding/
+- title: Teaching
+  url: /teaching/
+- title: CMD
+  url: /cmd/
+- title: Contact
+  url: /contact/

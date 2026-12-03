@@ -1,5 +1,8 @@
 # Welcome to Jekyll!
 #
+# OJO: título, descripción, logo, tema de color (skin) y los datos del autor
+# se rellenan solos desde datos_web.xlsx (pestaña General). Cámbialos allí.
+#
 # This config file is meant for settings that affect your entire site, values
 # which you are expected to set up once and rarely need to edit after that.
 # For technical reasons, this file is *NOT* reloaded automatically when you use
@@ -189,6 +192,8 @@ exclude:
   - tmp
   - /docs # ignore Minimal Mistakes /docs
   - /test # ignore Minimal Mistakes /test
+  - datos_web.xlsx # el Excel con los datos de la web (no se publica)
+  - "~$datos_web.xlsx"
 keep_files:
   - .git
   - .svn

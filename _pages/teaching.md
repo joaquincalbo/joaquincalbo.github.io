@@ -1,22 +1,23 @@
 ---
+# Generado automáticamente desde datos_web.xlsx: no lo edites aquí, cambia el Excel.
+title: Teaching
 layout: single
 permalink: /teaching/
 author_profile: true
-title: Teaching
 ---
 
 ## Informatics for Chemistry
 
-[Aplicaciones Informáticas en Química](https://www.uv.es/qai/){:target="\_blank"}: 1st year BSc Chemistry subject
+<a href="https://www.uv.es/qai/" target="_blank" rel="noopener">Aplicaciones Informáticas en Química</a>: 1st year BSc Chemistry subject
+
 
 ## Quantum Chemistry and Spectroscopy
 
-[Orbital explorer](https://elearning.rutgers.edu/orbitalexplorer/){:target="\_blank"}: visualization of orbitals and BingOrbital
+<a href="https://elearning.rutgers.edu/orbitalexplorer/" target="_blank" rel="noopener">Orbital explorer</a>: visualization of orbitals and BingOrbital
+
 
 ## Linux and Linux System Managing
 
-[EM-TCCM](https://www.emtccm.org/){:target="\_blank"}: Master in Theoretical chemistry and Computational Modelling  
-[Linux Introduction](/assets/documents/linux slides.pptx){:target="\_blank"}: Introduction to Linux slides in PowerPoint  
-[The Linux Command Line](/assets/documents/LINUX_TheCommandLine.pdf){:target="\_blank"}: An excellent book for Linux beginners  
-
-
+<a href="https://www.emtccm.org/" target="_blank" rel="noopener">EM-TCCM</a>: Master in Theoretical chemistry and Computational Modelling  
+<a href="/assets/documents/linux%20slides.pptx" target="_blank" rel="noopener">Linux Introduction</a>: Introduction to Linux slides in PowerPoint  
+<a href="/assets/documents/LINUX_TheCommandLine.pdf" target="_blank" rel="noopener">The Linux Command Line</a>: An excellent book for Linux beginners

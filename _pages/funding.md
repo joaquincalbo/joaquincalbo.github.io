@@ -1,26 +1,33 @@
 ---
+# Generado automáticamente desde datos_web.xlsx: no lo edites aquí, cambia el Excel.
+title: Funding
 layout: single
 permalink: /funding/
-title: Funding
 gallery:
-  - image_path: /assets/images/funding1.jpg
-  - image_path: /assets/images/funding2.jpg
+- url: /assets/images/funding1.jpg
+  image_path: /assets/images/funding1.jpg
+  alt: ''
+- url: /assets/images/funding2.jpg
+  image_path: /assets/images/funding2.jpg
+  alt: ''
 ---
 
 ## Opportunities
 
 Please get in touch with your CV and motivation before academic year for checking the opportunities in the following academic year.
 
-PhD fellowships: 
-- [FPU national fellowship](https://www.ciencia.gob.es/Universidades/FPU.html) (call opens early in the calendar year)
-- [GVA regional fellowship](https://ceice.gva.es/es/web/ciencia/convocatorias-actuales) (call opens early in the academic year)
-- [UV AdT university fellowship](https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/financiacion/programa-ayudas-investigacion-uv/contratacion-personal-investigador-1285946452508.html) (call opens during the first semester)
-- [Fundación La Caixa INPhINIT](https://fundacionlacaixa.org/es/becas-doctorado-inphinit-convocatoria-retaining) (call opens early in the calendar year)
-  
+PhD fellowships:
+
+- <a href="https://www.ciencia.gob.es/Universidades/FPU.html" target="_blank" rel="noopener">FPU national fellowship</a> (call opens early in the calendar year)
+- <a href="https://ceice.gva.es/es/web/ciencia/convocatorias-actuales" target="_blank" rel="noopener">GVA regional fellowship</a> (call opens early in the academic year)
+- <a href="https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/financiacion/programa-ayudas-investigacion-uv/contratacion-personal-investigador-1285946452508.html" target="_blank" rel="noopener">UV AdT university fellowship</a> (call opens during the first semester)
+- <a href="https://fundacionlacaixa.org/es/becas-doctorado-inphinit-convocatoria-retaining" target="_blank" rel="noopener">Fundación La Caixa INPhINIT</a> (call opens early in the calendar year)
+
 Postdoc fellowships:
-- [Marie Curie MSCA fellowship](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) (contact period: early in the calendar year)
-- [JdC national fellowship](https://www.aei.gob.es/convocatorias/buscador-convocatorias) (call opens early in the academic year)
-- [GVA regional fellowship](https://ceice.gva.es/es/web/ciencia/convocatorias-actuales) (call opens early in the academic year)
+
+- <a href="https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships" target="_blank" rel="noopener">Marie Curie MSCA fellowship</a> (contact period: early in the calendar year)
+- <a href="https://www.aei.gob.es/convocatorias/buscador-convocatorias" target="_blank" rel="noopener">JdC national fellowship</a> (call opens early in the academic year)
+- <a href="https://ceice.gva.es/es/web/ciencia/convocatorias-actuales" target="_blank" rel="noopener">GVA regional fellowship</a> (call opens early in the academic year)
 
 
 ## Projects as PI
@@ -44,5 +51,6 @@ Postdoc fellowships:
 - 2017-2019 GV (APOSTD)  
   "Diseño in silico de MOFs para la reducción catalítica de CO2"  
   APOSTD/2017/081
+
 
 {% include gallery %}
