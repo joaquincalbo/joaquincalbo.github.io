@@ -1,0 +1,62 @@
+# Publica la web cada vez que se sube un cambio (por ejemplo, un nuevo datos_web.xlsx).
+#   1) lee datos_web.xlsx y genera las páginas (_herramientas/excel_a_web.py)
+#   2) construye la web con Jekyll, igual que GitHub Pages
+#   3) la publica en joaquincalbo.github.io
+# Requisito (una sola vez): Settings → Pages → Build and deployment → Source: «GitHub Actions».
+# Si algo falla, la versión anterior de la web sigue publicada y GitHub avisa por email.
+
+name: Publicar web desde el Excel
+
+on:
+  push:
+    branches: [master, main]
+  workflow_dispatch:        # botón «Run workflow» en la pestaña Actions
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Leer el Excel y generar las páginas
+        run: |
+          pip install --quiet openpyxl pyyaml
+          python _herramientas/excel_a_web.py datos_web.xlsx
+
+      - name: Preparar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Construir la web con Jekyll
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - name: Empaquetar la web
+        uses: actions/upload-pages-artifact@v3
+
+  publicar:
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - name: Publicar en GitHub Pages
+        id: despliegue
+        uses: actions/deploy-pages@v5
