@@ -38,7 +38,7 @@ carousels:
 ## The MolMatTC group & UIQT
 
 Molecular Materials Theoretical Chemistry group (<a href="http://www.molmattc.com/" target="_blank" rel="noopener">website</a>)  
-Group leader: <a href="https://www2.scopus.com/authid/detail.uri?authorId=7006148186" target="_blank" rel="noopener">Prof. Enrique Ortí</a>  
+Group leader: <a href="https://scholar.google.com/citations?user=TIETxYYAAAAJ&hl=es" target="_blank" rel="noopener">Prof. Enrique Ortí</a>  
 Theoretical Chemistry Research Unit (UIQT)
 
 
